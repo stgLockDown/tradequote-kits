@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stglockdown.github.io/tradequote-kits/sitemap.xml
